@@ -1,0 +1,11 @@
+# Compiled Java
+*.class
+
+# Temporary editor files
+tempCodeRunnerFile.cpp
+
+# Compiled C++ executables
+/diff
+/enum
+/new
+/new2
