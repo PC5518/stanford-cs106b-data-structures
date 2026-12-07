@@ -1,0 +1,1 @@
+just the basic working rule of cin and cout
