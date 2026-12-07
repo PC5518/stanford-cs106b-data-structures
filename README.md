@@ -8,4 +8,7 @@ eg.:  std::cout << <<std::endll; here the data is displayed on the console as an
       std::ofstream    here the data is tranfered to the file specifically selected. eg:  std::ofstream file(narayan.txt); 
       the if i wanna send the data file << "this text is being transfered to the file of narayan.txt"
 
-* In general, std::ios acts as the control center and status monitor for C++ input/output streams (like cin, cout, and file streams). 
+* In general, std::ios acts as the control center and status monitor for C++ input/output streams (like cin, cout, and file streams).
+
+* now this is the workijgn rule of the input role in ifstream
+<img width="781" height="503" alt="image" src="https://github.com/user-attachments/assets/d958551a-cba2-4713-9826-0cde0218e665" />
