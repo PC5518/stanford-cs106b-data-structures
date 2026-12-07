@@ -1,5 +1,5 @@
 #include <iostream>
 #include <fstream>
 int main() {
-    std::ofstream createfile("new.cpp");
+    std::ofstream file("test.txt");
 }
