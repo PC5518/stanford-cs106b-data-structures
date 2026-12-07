@@ -12,3 +12,17 @@ eg.:  std::cout << <<std::endll; here the data is displayed on the console as an
 
 * now this is the workijgn rule of the input role in ifstream
 <img width="781" height="503" alt="image" src="https://github.com/user-attachments/assets/d958551a-cba2-4713-9826-0cde0218e665" />
+
+
+''' #include <iostream>
+#include <fstream>
+int main()  {
+    std::ifstream file("sample.txt");
+    std::string word;
+    while (file>> word) {
+        std::cout << word <<" ";
+        //  Because the bookmark stayed where it left off, C++ skips the space and reads "are", moving the bookmark forward again
+    }
+} 
+'''
+Because the bookmark stayed where it left off, C++ skips the space and reads "are", moving the bookmark forward again
