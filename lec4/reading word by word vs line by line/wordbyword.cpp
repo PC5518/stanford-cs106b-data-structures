@@ -1,4 +1,8 @@
 #include <iostream>
+#include <fstream>
 int main()  {
-    std::
+    std::ifstream file("sample.txt");
+    std::string word;
+    file>> word;
+    std::cout<<word <<std::endl;
 }
