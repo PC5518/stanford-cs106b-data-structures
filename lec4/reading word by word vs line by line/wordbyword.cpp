@@ -3,6 +3,7 @@
 int main()  {
     std::ifstream file("sample.txt");
     std::string word;
-    file>> word;
-    std::cout<<word <<std::endl;
+    while (file>> word) {
+        std::cout << word <<" ";
+    }
 }
