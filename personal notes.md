@@ -42,3 +42,5 @@ here x is also an object (though normally named as variable)
 • std:: (Folder): Yeh C++ ka standard folder (namespace) hai taaki built-in naam tumhare code ke naamo se mix na hon.
 • cout (Ready-made Object): cout bhi ek object hai (jo ostream class se bana hai) aur std folder ke andar rakha hai—isliye hum std::cout likh kar usse use karte hain!
 
+
+i realsise when we deal with classes in the whoke script we play with objects within objects ?
