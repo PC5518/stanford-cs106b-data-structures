@@ -44,3 +44,5 @@ here x is also an object (though normally named as variable)
 
 
 i realsise when we deal with classes in the whoke script we play with objects within objects ?
+Object oriented definition 
+basically in simple language the one whoch ois created via class is an object in mordern C++
