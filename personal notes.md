@@ -27,3 +27,8 @@ int main()  {
 } 
 ```
 Because the bookmark stayed where it left off, C++ skips the space and reads "are", moving the bookmark forward again
+
+
+object is basically nothinng but anythign created from "class". 
+int x =23;
+here x is also an object (though normally named as variable)
