@@ -32,3 +32,13 @@ Because the bookmark stayed where it left off, C++ skips the space and reads "ar
 object is basically nothinng but anythign created from "class". 
 int x =23;
 here x is also an object (though normally named as variable)
+
+
+
+• Class (Blueprint / Sancha): Yeh bas ek design ya naksha hota hai (jaise gujiya banane ka sancha ya ghar ka map). Isse memory nahi ghirती.
+• Object (Asli Cheez): Jo cheez class ke blueprint se banti hai, woh Object hoti hai (jaise sancha use karke bani asli gujiya). Ek class se tum kitne bhi objects bana sakte ho.
+• int vs class: int, char, double simple built-in types hain—inke saath banne wali cheez ko aam bhasha mein variable bolte hain (int x = 5;), object nahi. Object hamesha class se banta hai.
+• iostream (Toolbox): Yeh ek header file hai jisme input/output ke saare tools rakhe hain.
+• std:: (Folder): Yeh C++ ka standard folder (namespace) hai taaki built-in naam tumhare code ke naamo se mix na hon.
+• cout (Ready-made Object): cout bhi ek object hai (jo ostream class se bana hai) aur std folder ke andar rakha hai—isliye hum std::cout likh kar usse use karte hain!
+
