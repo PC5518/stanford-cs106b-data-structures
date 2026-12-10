@@ -11,3 +11,4 @@ int main() {
     
     }
 }
+// templates are type safe 
