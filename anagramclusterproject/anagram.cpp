@@ -10,7 +10,7 @@ int main() {
 };
     std::vector<std::string> copy(words);
     std::map<std::string, std::vector<std::string>> anagram;
-    int value=1;
+    int value=0;
     for (std::string i: words) {
         std::sort(i.begin(), i.end());
         for (auto j: anagram) { // this one is nothing but a pair 
