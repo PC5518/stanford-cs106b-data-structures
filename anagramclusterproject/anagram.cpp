@@ -26,7 +26,7 @@ int main() {
     for (auto [key, array]: anagram) {
         std::cout << key<<": "; 
         for (auto element : array) {
-            std::cout << element<< " " 
+            std::cout << element<< " " ;
         }
         std::cout <<"\n" <<std::endl ;
     }
