@@ -1,1 +1,2 @@
 ms julie zelensky has discussed this in lecture 7
+this belongs to lecture 7 and here i have solved my approach to anagram problem
