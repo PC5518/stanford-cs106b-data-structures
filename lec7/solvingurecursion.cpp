@@ -1,14 +1,11 @@
 #include <iostream>
-int value= 0;
-int decrement(int& b) {
-    return --b; 
-};
-
+int factorial(int n) {
+    if (n  != 1) {
+        return n*factorial(n-1);
+    } else {
+        return 1;
+    }
+}
 int main() {
-    int a =10;
-    int value =a;
-    while (a-1 !=0 )   {
-        value =  value*decrement(a);
-    } 
-    std::cout <<value <<std::endl;
-};
+    std::cout<< factorial(10) <<std::endl;
+}
