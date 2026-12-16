@@ -1,13 +1,10 @@
 #include <iostream>
-int number =0; // now the biggest thign is that i shouyld learn avoiding this fucntnion counter
+// now the biggest thign is that i shouyld learn avoiding this fucntnion counter
+// now if i observe this carefully then evaluting a power is nothign but power =  a *   a^ (n-1)
 int power(int base, int exponent) {
-    number++;
-    if (number <= exponent) {
-        return base*power(base, exponent);
-    } else {
-        return 1;
-        number =0; 
-    }
+    if  (exponent > 0 ) {
+        return base * power(base, exponent-1);
+    }; 
 };
 // int loopusage(int base, int exponent) {
 //     int value=base  ;
@@ -18,6 +15,5 @@ int power(int base, int exponent) {
 // }; 
 int main() {
     // so c++ has no expoential fxn.  so we have to design a recursive fnx
-    std::cout << loopusage(2,3)<< std::endl;
     std::cout << power (2,3)<< "\n";
 };
