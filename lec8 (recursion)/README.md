@@ -11,3 +11,15 @@ this is then intuition i got and here's my appoarch mentioned in the power exxam
 <img width="1136" height="425" alt="image" src="https://github.com/user-attachments/assets/a691c68d-c7e4-464c-8931-6e67346ba2a6" />
 
 
+## usign induction of discrete mathematics intution. first wwe should use the base case approach then the recursive fxn calling
+
+
+``` #include <iostream>
+int raise(int base, int exponent) {
+    if (exponent==0) {  // this is the base case and this is highly regarded to use because in tougher probelms this will be the game changer!
+        return 1 ;
+    } else {
+        return base*raise(base, exponent-1); // this is the recursive case meaningijn gthe same fxn itslef i sbeign called agaijn
+    }
+};
+int main( ) {std::cout << raise(2,3); } ```
