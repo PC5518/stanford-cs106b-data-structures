@@ -6,6 +6,7 @@ int power(int base, int exponent) {
         return base*power(base, exponent);
     } else {
         return 1;
+        number =0; 
     }
 };
 // int loopusage(int base, int exponent) {
