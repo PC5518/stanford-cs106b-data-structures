@@ -2,12 +2,13 @@
 starting with julie zelensky's lectures to  programmign abstraction 
 # stanford-cs106b-data-structures
 
-# Stanford CS106B — Programming Abstractions
+<a href="https://identity.stanford.edu/visual-identity/stanford-logos/">
+  <img src="https://identity.stanford.edu/wp-content/uploads/sites/3/2020/06/wordmark-nospace-red.png" alt="Stanford University" height="36">
+</a>
 
-![Course](https://img.shields.io/badge/Stanford-CS106B-8C1515?style=for-the-badge&logo=academia&logoColor=white)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Instructor](https://img.shields.io/badge/Instructor-Julie%20Zelenski-2F4F4F?style=for-the-badge)
-![Lectures](https://img.shields.io/badge/Syllabus-27%20Lectures-1F6FEB?style=for-the-badge)
+# CS106B — Programming Abstractions
+
+**Instructor:** Julie Zelenski &nbsp;|&nbsp; **Language:** C++ &nbsp;|&nbsp; **Lectures:** 27
 
 > Complete lecture syllabus for Stanford's **CS106B: Programming Abstractions** (Data Structures & Algorithms in C++).
 
