@@ -9,3 +9,4 @@ int factorial(int n) {
 int main() {
     std::cout<< factorial(10) <<std::endl;
 }
+// recursive function is nothing but the on ewho calls itself !! simple 
