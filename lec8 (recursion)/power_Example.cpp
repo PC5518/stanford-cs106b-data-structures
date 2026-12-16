@@ -1,5 +1,5 @@
 #include <iostream>
-int number =0;
+int number =0; // now the biggest thign is that i shouyld learn avoiding this fucntnion counter
 int power(int base, int exponent) {
     number++;
     if (number <= exponent) {
