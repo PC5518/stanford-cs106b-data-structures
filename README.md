@@ -1,5 +1,10 @@
 # stanford-cs106b-data-structures
 starting with julie zelensky's lectures to  programmign abstraction 
+# stanford-cs106b-data-structures
+
+Starting with Julie Zelenski's lectures on Programming Abstractions (Stanford CS106B).
+
+```text
 Stanford-CS106B-Programming-Abstractions/
 │
 ├── 01-C++-Foundations/
@@ -44,3 +49,4 @@ Stanford-CS106B-Programming-Abstractions/
 └── 08-Wrap-Up-and-Standard-C++/
     ├── [ ] Lecture 26 - Final Exam Review & Looking Ahead
     └── [ ] Lecture 27 - Standard Template Library (STL) & C++ without CS106 Libraries (Guest: Keith Schwarz)
+```
