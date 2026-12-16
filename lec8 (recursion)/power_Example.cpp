@@ -4,7 +4,7 @@
 int power(int base, int exponent) {
     if  (exponent > 0 ) {
         return base * power(base, exponent-1);
-    }; 
+    } else {return 1 ;}  
 };
 // int loopusage(int base, int exponent) {
 //     int value=base  ;
@@ -15,5 +15,5 @@ int power(int base, int exponent) {
 // }; 
 int main() {
     // so c++ has no expoential fxn.  so we have to design a recursive fnx
-    std::cout << power (2,3)<< "\n";
+    std::cout << power (4,6)<< "\n";
 };
