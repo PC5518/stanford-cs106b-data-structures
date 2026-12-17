@@ -15,5 +15,5 @@ unsigned long long power(unsigned long long  base, unsigned long long exponent) 
     }
 };
 int main(){
-    std::cout <<power(2,100);
+    std::cout <<power(2,60);
 }
