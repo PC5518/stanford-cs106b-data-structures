@@ -27,3 +27,4 @@ int main( ) {std::cout << raise(2,3); }
 ```
 
 <img width="1004" height="765" alt="image" src="https://github.com/user-attachments/assets/cbd9dc8b-8411-4fbc-9ace-5280893bda08" />
+<img width="981" height="727" alt="image" src="https://github.com/user-attachments/assets/1cee6fa6-2946-4e2a-b19c-9bd912894742" />
