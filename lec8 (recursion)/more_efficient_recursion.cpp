@@ -6,7 +6,7 @@ int power(int base, int exponent) {
     if (exponent==0) {
         return 1;
     } else {
-            int half = power(base, exponent/2);
+            long long half = power(base, exponent/2);
         if  (exponent%2== 0) {
             return half*half;
         } else {
@@ -15,5 +15,5 @@ int power(int base, int exponent) {
     }
 };
 int main(){
-    std::cout <<power(2,4);
+    std::cout <<power(2,100);
 }
