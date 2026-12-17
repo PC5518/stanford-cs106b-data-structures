@@ -2,7 +2,7 @@
 // now this is the more efficient way of recusion.
 // here i am trying to reduce the base directly to half. and this will make the problem more easy. and fast.
 //  this is also known as divide and conquer method.
-int power(int base, int exponent) {
+long long power(int base, int exponent) {
     if (exponent==0) {
         return 1;
     } else {
