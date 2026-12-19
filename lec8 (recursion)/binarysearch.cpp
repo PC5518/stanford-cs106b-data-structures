@@ -1,19 +1,23 @@
 #include <iostream>
 #include <vector>
 #include <algorithm>
-int storage(std::vector<int> v) {
-    std::vector<int>  store(v);
-    return 1;
-}
+struct storage {
+    std::vector<int>  vector;
+};
+storage store;
 int count=0;
 int find(std::vector<int> v,  int a){
-    storage(vector)
+    if (count==0) {
+        store.vector=  v ;
+    }
+    count++;
     if (v.empty()==true ) {
         return -1; // this means not found and this is the base case!!! 
     } 
     int mid_index =  int(((v.size()+1)/2)-1);
     if (v[mid_index]==a) {
         return mid_index;
+        auto it=  std::find(store.vector.begin(), store.vector.end(), store.vector[mid_index]);
     }
     if (v[mid_index]> a) {
         std::vector newv(v.begin(), v.begin()+mid_index);
