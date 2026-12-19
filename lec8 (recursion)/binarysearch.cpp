@@ -2,6 +2,9 @@
 #include <vector>
 #include <algorithm>
 int find(std::vector<int> v,  int a){
+    if (v.empty()==true ) {
+        return -1; // this means not found and this is the base case!!! 
+    } 
     int mid_index =  int((v.size()+1)/2);
     if (v[mid_index]==a) {
         return mid_index;
@@ -11,10 +14,10 @@ int find(std::vector<int> v,  int a){
         return find(newv, a);
     }
     if (v[mid_index]> a) {
-        std::vector newv(v.begin()+mid_index-1, v.end());
+        std::vector newv(v.begin()+mid_index, v.end());
         return find(newv, a);
     }
-    return 1;
+
        
 };
 int main()  {
