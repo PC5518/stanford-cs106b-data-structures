@@ -6,7 +6,7 @@ struct storage {
 };
 storage store;
 int count=0;
-int find(std::vector<int> v,  int a){
+int find(std::vector<int>& v,  int a){
     if (count==0) {
         store.vector=  v ;
     }
