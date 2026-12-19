@@ -12,6 +12,8 @@ bool ispalindrome(std::string str)  {
         return ispalindrome(str );
     }
     return false; 
+    // so basically if is likem if this conditon satifies in the path it's fine else move on
+
 }
 int main() {
     std::cout <<ispalindrome("racecar") <<std::endl;
