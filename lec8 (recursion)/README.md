@@ -35,4 +35,8 @@ this is my code to perform divide and conquire method
 
 
 # Binary search 
-* so in binary search is nothing  but divide and conquer.
+* so in binary search is nothing  but divide and conquer. it's a classic divide and conquer analysis and works very efficiently;.
+
+
+<img width="963" height="723" alt="image" src="https://github.com/user-attachments/assets/4af5772f-48dd-4f99-81f4-858b924986a4" />
+
