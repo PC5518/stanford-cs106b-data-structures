@@ -2,7 +2,7 @@
 #include <iostream>
 #include <string>
 bool ispalindrome(std::string string) {
-    if (string.length() <=1 ) {
+    if (string.length() ==0 ) {
         return true;
     }
     if (*string.begin()== *string.end()-1)//  now here we will use recursion 
@@ -13,6 +13,6 @@ bool ispalindrome(std::string string) {
     } else return false;
 }
 int main() {
-    std::cout << ispalindrome("adjfnks");
+    std::cout << ispalindrome("aaa");
     
 } 
