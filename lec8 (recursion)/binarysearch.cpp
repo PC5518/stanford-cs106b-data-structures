@@ -6,7 +6,15 @@ int find(std::vector v,  int a){
     if (v[mid_index]==a) {
         return mid_index;
     }
-    if 
+    if (v[mid_index]< a) {
+        std::vector newv(v.begin(), v.begin()+mid_index);
+        return find(newv, a);
+    }
+    if (v[mid_index]> a) {
+        std::vector newv(v.begin()+mid_index-1, v.end());
+        return find(newv, a);
+    }
+       
 }
 int main()  {
 
