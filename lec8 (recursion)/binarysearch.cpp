@@ -9,11 +9,11 @@ int find(std::vector<int> v,  int a){
     if (v[mid_index]==a) {
         return mid_index;
     }
-    if (v[mid_index]< a) {
+    if (v[mid_index]> a) {
         std::vector newv(v.begin(), v.begin()+mid_index);
         return find(newv, a);
     }
-    if (v[mid_index]> a) {
+    if (v[mid_index]< a) {
         std::vector newv(v.begin()+mid_index, v.end());
         return find(newv, a);
     }
