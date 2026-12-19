@@ -5,7 +5,7 @@ int find(std::vector<int> v,  int a){
     if (v.empty()==true ) {
         return -1; // this means not found and this is the base case!!! 
     } 
-    int mid_index =  int((v.size()+1)/2);
+    int mid_index =  int(((v.size()+1)/2)-1);
     if (v[mid_index]==a) {
         return mid_index;
     }
