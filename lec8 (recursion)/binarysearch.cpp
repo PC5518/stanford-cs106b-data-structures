@@ -21,7 +21,7 @@ int find(std::vector<int>& v,  int a){
     }
     if (v[mid_index]> a) {
         std::vector newv(v.begin(), v.begin()+mid_index);
-        return find(newv, a);
+        return find(newv, a);  // next i will do it by without slicing
     }
     if (v[mid_index]< a) {
         std::vector newv(v.begin()+mid_index+1, v.end());
