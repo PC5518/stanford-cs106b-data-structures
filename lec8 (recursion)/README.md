@@ -39,4 +39,5 @@ this is my code to perform divide and conquire method
 
 
 <img width="963" height="723" alt="image" src="https://github.com/user-attachments/assets/4af5772f-48dd-4f99-81f4-858b924986a4" />
+<img width="921" height="721" alt="image" src="https://github.com/user-attachments/assets/27423aa3-338e-4213-8a56-36c04f58bc23" />
 
