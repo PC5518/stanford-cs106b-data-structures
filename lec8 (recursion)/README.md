@@ -32,3 +32,7 @@ this is my code to perform divide and conquire method
 
 # Application of recursion:  palindrome analysis by julie zelensky.
 <img width="978" height="734" alt="image" src="https://github.com/user-attachments/assets/350fd4cc-2f05-46cc-a75f-26ffe23c06e4" />
+
+
+# Binary search 
+* so in binary search is nothing  but divide and conquer.
