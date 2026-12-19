@@ -3,6 +3,7 @@
 #include <string>
 #include <iterator>
 bool ispalindrome(std::string str)  {
+    std::cout << str<< "\n";
     if (str.length()<=1 ){
         return true;
     } 
