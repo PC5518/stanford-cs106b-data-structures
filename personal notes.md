@@ -47,5 +47,8 @@ i realsise when we deal with classes in the whoke script we play with objects wi
 Object oriented definition 
 basically in simple language the one whoch ois created via class is an object in mordern C++
 
-# combination peaks in the median 
+# combination peaks in the median : just an old jee adv concept from mathematics. kota times:) 
 <img width="790" height="440" alt="image" src="https://github.com/user-attachments/assets/1cb2c854-af79-4ed8-b0c9-9d2039a7873e" />
+
+# my obervation on return in fxns we often use mostly for termination
+* basiclly we use return (datatype data)/fxn_itself when we wsnt to compute a data or if i don't wan't return anythign(liek void fxn(arguments)) we just do return; or simplly call the fxn if we want recursion under void returnign based fxn s
