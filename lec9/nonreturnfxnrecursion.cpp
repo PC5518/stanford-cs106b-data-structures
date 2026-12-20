@@ -3,10 +3,12 @@ int triangle(int lenght) {
     if (lenght!=0)
     {for (int i =0; i< lenght; i++  ) {
         std::cout << "*";
-    }}
+    }
+
     return  triangle(lenght-1);
+}
     else return 0;
-    
+    return -1;
 }
 int main() {
     // so this procedural recusion is nothing but a recusion or a way of solving without a fxn returning any data. 
