@@ -4,6 +4,7 @@ int triangle(int lenght) {
     {for (int i =0; i< lenght; i++  ) {
         std::cout << "*";
     }
+    std::cout << "\n";
 
     return  triangle(lenght-1);
 }
