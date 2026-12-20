@@ -37,7 +37,11 @@ this is my code to perform divide and conquire method
 # Binary search 
 * so in binary search is nothing  but divide and conquer. it's a classic divide and conquer analysis and works very efficiently;.
 
-
 <img width="963" height="723" alt="image" src="https://github.com/user-attachments/assets/4af5772f-48dd-4f99-81f4-858b924986a4" />
 <img width="921" height="721" alt="image" src="https://github.com/user-attachments/assets/27423aa3-338e-4213-8a56-36c04f58bc23" />
 
+# understanding combinatorics using recusion and pascal's identity proof and visual understanding 
+<img width="1873" height="1032" alt="image" src="https://github.com/user-attachments/assets/c595c424-370e-4877-b5de-53fa6fc26f3b" />
+
+# the working rule of algorithm in pascal's identity. using recursion 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8b4f5164-561f-44bd-ad59-c569c889c0ef" />
