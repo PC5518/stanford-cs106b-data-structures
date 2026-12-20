@@ -42,3 +42,6 @@ this is my code to perform divide and conquire method
 
 # understanding combinatorics using recusion and pascal's identity proof and visual understanding 
 <img width="1873" height="1032" alt="image" src="https://github.com/user-attachments/assets/c595c424-370e-4877-b5de-53fa6fc26f3b" />
+
+# the working rule of algorithm in pascal's identity. using recursion 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8b4f5164-561f-44bd-ad59-c569c889c0ef" />
