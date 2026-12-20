@@ -12,5 +12,5 @@ int choose(int n, int r) {
     return choose(n-1, r-1) + choose(n-1, r);
 }
 int main() {
-    std::cout <<choose(40,2) <<std::endl;
+    std::cout <<choose(40,20) <<std::endl;
 }
