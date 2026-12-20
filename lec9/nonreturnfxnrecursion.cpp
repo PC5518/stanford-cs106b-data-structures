@@ -1,5 +1,8 @@
 #include <iostream>
-int triangle(int lenght) {
+void triangle(int lenght) {
+    if (lenght==0) {
+        return ; // we use this return when we purely want to get out without any return value
+    }
     if (lenght!=0)
     {for (int i =0; i< lenght; i++  ) {
         std::cout << "*";
