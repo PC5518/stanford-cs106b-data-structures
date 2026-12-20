@@ -46,3 +46,6 @@ here x is also an object (though normally named as variable)
 i realsise when we deal with classes in the whoke script we play with objects within objects ?
 Object oriented definition 
 basically in simple language the one whoch ois created via class is an object in mordern C++
+
+# combination peaks in the median 
+<img width="790" height="440" alt="image" src="https://github.com/user-attachments/assets/1cb2c854-af79-4ed8-b0c9-9d2039a7873e" />
