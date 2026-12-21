@@ -17,3 +17,6 @@
 <img width="1882" height="1031" alt="image" src="https://github.com/user-attachments/assets/94945c26-84eb-4602-bd92-730d5502512c" />
 
 <img width="1863" height="957" alt="image" src="https://github.com/user-attachments/assets/d1e28935-0bdc-4a6a-a3d3-bd48c1b8aa16" />
+
+# appllication of recursion , mother of all problems: computing permutations       PnC 
+<img width="954" height="726" alt="image" src="https://github.com/user-attachments/assets/91167bc9-569c-4341-8898-a564a630048d" />
