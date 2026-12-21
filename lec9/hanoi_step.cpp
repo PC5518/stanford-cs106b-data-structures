@@ -7,4 +7,4 @@ void hanoi(int n, char a, char b, char c ) {
 }
 int main() {
     hanoi(3,'a', 'b', 'c');
-}
+} // left to  do oncce again 
