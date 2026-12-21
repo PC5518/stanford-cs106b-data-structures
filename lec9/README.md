@@ -14,4 +14,6 @@
 <img width="1266" height="1059" alt="image" src="https://github.com/user-attachments/assets/d6908a1e-4544-406a-b030-91d49f121d28" />
 
 # tower of hanoi algorithm to showcase the step by reversing all of what we did  
+<img width="1882" height="1031" alt="image" src="https://github.com/user-attachments/assets/94945c26-84eb-4602-bd92-730d5502512c" />
+
 <img width="1863" height="957" alt="image" src="https://github.com/user-attachments/assets/d1e28935-0bdc-4a6a-a3d3-bd48c1b8aa16" />
