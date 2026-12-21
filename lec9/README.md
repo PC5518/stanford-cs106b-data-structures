@@ -8,3 +8,6 @@
 <img width="958" height="724" alt="image" src="https://github.com/user-attachments/assets/3289f95d-f90c-4222-9a30-54840cf32832" />
 <img width="1341" height="1076" alt="image" src="https://github.com/user-attachments/assets/ee5c2820-8a35-4fcf-98e4-dc28d55dc070" />
 <img width="949" height="721" alt="image" src="https://github.com/user-attachments/assets/dc281e5d-3128-406a-b1e9-0c7e2c871adb" />
+
+# application of recursion:  tower of hanoi
+<img width="1310" height="1047" alt="image" src="https://github.com/user-attachments/assets/650d2579-9699-443b-a03e-83678d28823a" />
