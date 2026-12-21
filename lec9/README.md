@@ -11,3 +11,4 @@
 
 # application of recursion:  tower of hanoi
 <img width="1310" height="1047" alt="image" src="https://github.com/user-attachments/assets/650d2579-9699-443b-a03e-83678d28823a" />
+<img width="1266" height="1059" alt="image" src="https://github.com/user-attachments/assets/d6908a1e-4544-406a-b030-91d49f121d28" />
