@@ -21,3 +21,4 @@
 # appllication of recursion , mother of all problems: computing permutations       PnC 
 <img width="954" height="726" alt="image" src="https://github.com/user-attachments/assets/91167bc9-569c-4341-8898-a564a630048d" />
 <img width="939" height="719" alt="image" src="https://github.com/user-attachments/assets/ce0c82b7-e91f-4432-bbd4-092b7f8c07e8" />
+<img width="1844" height="970" alt="image" src="https://github.com/user-attachments/assets/4f654a13-ed6d-4cb8-a8ec-b8068368cc81" />
