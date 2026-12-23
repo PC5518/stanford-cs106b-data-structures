@@ -65,6 +65,8 @@ stanford-cs106b-data-structures/
 
 ---
 
+imp parts:  forming the permutations in lec 9 # abhyas
+
 ## Course Architecture
 
 | Phase | Lectures | Core Focus |
