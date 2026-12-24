@@ -22,7 +22,7 @@
   │                                                                                ▼
   │                                                                   [Base] permute("ACB", "")
   │                                                                          🖨️ PRINT: ACB
-  │                                                                          ❌ (Returns & Dies)
+  │                                                                          ❌ (Returns & Dies)  // thjs this is whwere the base case will work
   │
   ├─▶ Loop i=1 (Picks 'B') ─────────┐
   │                                 ▼
