@@ -25,3 +25,4 @@
 
 # final logic ready for permuatations
 <img width="1715" height="976" alt="image" src="https://github.com/user-attachments/assets/67476504-7764-47f3-9fc7-5b3a8b1f80da" />
+<img width="1349" height="1056" alt="image" src="https://github.com/user-attachments/assets/0e380d06-6f77-4096-9efb-7909943f7b25" />
