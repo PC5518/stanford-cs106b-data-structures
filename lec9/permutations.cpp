@@ -16,5 +16,5 @@ void permutation(std::string computed, std::string left ) {
     return;
 }
 int main() {
-    permutation("", "ABC");
+    permutation("", "aditya");
 }
