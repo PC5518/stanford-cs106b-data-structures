@@ -6,3 +6,21 @@ startign with subsets.
 <img width="943" height="721" alt="image" src="https://github.com/user-attachments/assets/8786e4ad-cf20-45fc-bf65-a0b2031f5718" />
 
 <img width="1859" height="845" alt="image" src="https://github.com/user-attachments/assets/145dd1f5-3314-4d25-8c46-8e8efb55b116" />
+``` 
+("", "abc")
+                                /     \
+                      (Exclude 'a')  (Include 'a')
+                              /         \
+                             /           \
+                 ("", "bc")                 ("a", "bc")
+                  /      \                    /      \
+           (Ex. 'b')   (Inc. 'b')      (Ex. 'b')   (Inc. 'b')
+              /            \              /            \
+             /              \            /              \
+        ("", "c")        ("b", "c")   ("a", "c")      ("ab", "c")
+         /    \            /    \       /    \          /     \
+      (Ex c) (Inc c)    (Ex c)(Inc c)(Ex c)(Inc c)   (Ex c) (Inc c)
+       /        \          /      \    /      \        /       \
+   ("", "")  ("c", "")    ...    ...  ...    ...      ...  ("abc", "")
+   🖨️ "{}"    🖨️ "{c}"   🖨️"{b}" 🖨️"{bc}" 🖨️"{a}" 🖨️"{ac}" 🖨️"{ab}" 🖨️"{abc}"
+```
