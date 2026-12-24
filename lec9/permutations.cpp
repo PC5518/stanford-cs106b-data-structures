@@ -1,4 +1,5 @@
 #include <iostream>
+// i call this method as lockign in the states machiens in diferent states and then creatign different states by lockign and finally using that lockign as the final termination.
 void permutation(std::string computed, std::string left ) {
     if (left=="") {
         std::cout <<computed << "\n";
@@ -11,6 +12,7 @@ void permutation(std::string computed, std::string left ) {
             tempa= tempa+ left[i];
             tempb.erase(i,1);
             permutation(tempa, tempb);
+            
         }
     }
     return;
