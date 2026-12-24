@@ -1,5 +1,8 @@
 #include <iostream>
 // i call this method as lockign in the states machiens in diferent states and then creatign different states by lockign and finally using that lockign as the final termination.
+// Tree recursion: each loop iteration branches into a new state by fixing
+// one character into 'tempa', forming a decision tree down to the leaf (left == "").
+
 void permutation(std::string computed, std::string left ) {
     if (left=="") {
         std::cout <<computed << "\n";
