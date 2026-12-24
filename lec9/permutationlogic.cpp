@@ -13,7 +13,7 @@
   │                     │                                             [Base] permute("ABC", "")
   │                     │                                                    🖨️ PRINT: ABC
   │                     │                                                    ❌ (Returns & Dies)
-  │                     │
+  │                     │ this is the loop inside a de facto loop which generate the permutations
   │                     └─▶ Loop i=1 (Picks 'C') ─────┐
   │                                                   ▼
   │                                      [Clone 3]  permute("AC", "B")
