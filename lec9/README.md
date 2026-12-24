@@ -28,3 +28,5 @@
 
 # stanford slide
 <img width="1349" height="1056" alt="image" src="https://github.com/user-attachments/assets/0e380d06-6f77-4096-9efb-7909943f7b25" />
+startign with subsets. 
+<img width="927" height="724" alt="image" src="https://github.com/user-attachments/assets/4df390e1-1d5d-41c0-a377-9c5ab4c90460" />
