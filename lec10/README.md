@@ -35,3 +35,8 @@ startign with subsets.
 
 # recrusive backtraking
 <img width="1418" height="1079" alt="image" src="https://github.com/user-attachments/assets/81992450-70ee-4354-824e-d8cb846c57eb" />
+
+# pseudocode for backtracking 
+
+![Uploading image.png…]()
+
