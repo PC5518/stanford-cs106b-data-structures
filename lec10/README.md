@@ -28,3 +28,7 @@ startign with subsets.
 # these are the trees of recursive calls
 
 <img width="916" height="707" alt="image" src="https://github.com/user-attachments/assets/3e50ccba-c1f4-4239-8ec3-99828c8c18d0" />
+
+
+# exhaustive recursion
+<img width="959" height="716" alt="image" src="https://github.com/user-attachments/assets/1aeb86b6-8592-4d78-91a0-6050e9c3d688" />
