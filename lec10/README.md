@@ -1,0 +1,26 @@
+startign with subsets. 
+<img width="927" height="724" alt="image" src="https://github.com/user-attachments/assets/4df390e1-1d5d-41c0-a377-9c5ab4c90460" />
+
+# this is my own logic for subset formation. though not much efficient
+<img width="1860" height="909" alt="image" src="https://github.com/user-attachments/assets/094365e9-25aa-4a81-96a7-57f9a8a9be2a" />
+<img width="943" height="721" alt="image" src="https://github.com/user-attachments/assets/8786e4ad-cf20-45fc-bf65-a0b2031f5718" />
+
+<img width="1859" height="845" alt="image" src="https://github.com/user-attachments/assets/145dd1f5-3314-4d25-8c46-8e8efb55b116" />
+``` 
+("", "abc")
+                                /     \
+                      (Exclude 'a')  (Include 'a')
+                              /         \
+                             /           \
+                 ("", "bc")                 ("a", "bc")
+                  /      \                    /      \
+           (Ex. 'b')   (Inc. 'b')      (Ex. 'b')   (Inc. 'b')
+              /            \              /            \
+             /              \            /              \
+        ("", "c")        ("b", "c")   ("a", "c")      ("ab", "c")
+         /    \            /    \       /    \          /     \
+      (Ex c) (Inc c)    (Ex c)(Inc c)(Ex c)(Inc c)   (Ex c) (Inc c)
+       /        \          /      \    /      \        /       \
+   ("", "")  ("c", "")    ...    ...  ...    ...      ...  ("abc", "")
+   🖨️ "{}"    🖨️ "{c}"   🖨️"{b}" 🖨️"{bc}" 🖨️"{a}" 🖨️"{ac}" 🖨️"{ab}" 🖨️"{abc}"
+```
