@@ -24,3 +24,7 @@ startign with subsets.
    ("", "")  ("c", "")    ...    ...  ...    ...      ...  ("abc", "")
    🖨️ "{}"    🖨️ "{c}"   🖨️"{b}" 🖨️"{bc}" 🖨️"{a}" 🖨️"{ac}" 🖨️"{ab}" 🖨️"{abc}"
 ```
+
+# these are the trees of recursive calls
+
+<img width="916" height="707" alt="image" src="https://github.com/user-attachments/assets/3e50ccba-c1f4-4239-8ec3-99828c8c18d0" />
