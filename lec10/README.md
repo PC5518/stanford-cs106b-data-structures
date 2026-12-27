@@ -32,3 +32,6 @@ startign with subsets.
 
 # exhaustive recursion
 <img width="959" height="716" alt="image" src="https://github.com/user-attachments/assets/1aeb86b6-8592-4d78-91a0-6050e9c3d688" />
+
+# recrusive backtraking
+<img width="1418" height="1079" alt="image" src="https://github.com/user-attachments/assets/81992450-70ee-4354-824e-d8cb846c57eb" />
