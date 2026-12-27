@@ -38,5 +38,5 @@ startign with subsets.
 
 # pseudocode for backtracking 
 
-![Uploading image.png…]()
+<img width="933" height="718" alt="image" src="https://github.com/user-attachments/assets/3d47d16a-099c-4488-8c03-dbfe2c180947" />
 
