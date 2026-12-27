@@ -40,3 +40,10 @@ startign with subsets.
 
 <img width="933" height="718" alt="image" src="https://github.com/user-attachments/assets/3d47d16a-099c-4488-8c03-dbfe2c180947" />
 
+THE HEART OF BACKTRACKING (The "Do 
+→
+→
+ Recurse 
+→
+→
+ Undo" Pattern)
