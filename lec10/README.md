@@ -24,3 +24,30 @@ startign with subsets.
    ("", "")  ("c", "")    ...    ...  ...    ...      ...  ("abc", "")
    🖨️ "{}"    🖨️ "{c}"   🖨️"{b}" 🖨️"{bc}" 🖨️"{a}" 🖨️"{ac}" 🖨️"{ab}" 🖨️"{abc}"
 ```
+
+# these are the trees of recursive calls
+
+<img width="916" height="707" alt="image" src="https://github.com/user-attachments/assets/3e50ccba-c1f4-4239-8ec3-99828c8c18d0" />
+
+
+# exhaustive recursion
+<img width="959" height="716" alt="image" src="https://github.com/user-attachments/assets/1aeb86b6-8592-4d78-91a0-6050e9c3d688" />
+
+# recrusive backtraking
+<img width="1418" height="1079" alt="image" src="https://github.com/user-attachments/assets/81992450-70ee-4354-824e-d8cb846c57eb" />
+
+# pseudocode for backtracking 
+
+<img width="933" height="718" alt="image" src="https://github.com/user-attachments/assets/3d47d16a-099c-4488-8c03-dbfe2c180947" />
+
+THE HEART OF BACKTRACKING (The "Do 
+→
+→
+ Recurse 
+→
+→
+ Undo" Pattern)
+
+
+# backtracking:  the idea behind state saving
+<img width="1893" height="892" alt="image" src="https://github.com/user-attachments/assets/0a2e81f2-0d42-4018-ae16-4b4e0c71b8ee" />
