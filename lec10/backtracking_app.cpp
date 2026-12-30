@@ -7,14 +7,16 @@ void permutation(std::string& computed , int index ) {
     if (index== computed.length()-1) {
         return;
         // issue: both the the compured and left are   gettign mutated which si causing them to terminate the loop early 
-    } else {
+    }
+    else {
         for (int i =index; i < computed.length(); i++) {
             std::swap(computed[index], computed[i]);
-            std::cout <<computed <<std::endl;
-            
+            if (index== computed.length()-2) {
+                std::cout<< computed<<std::endl;
+            }
+            index++;
             permutation(computed, index);
         }
-            index++;
     }
     return;
 }
