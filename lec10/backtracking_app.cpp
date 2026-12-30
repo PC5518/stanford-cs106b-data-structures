@@ -5,17 +5,20 @@
 
 void permutation(std::string& computed , int index ) {
     if (index== computed.length()-1) {
-        std::cout <<computed << "\n";
+        return;
         // issue: both the the compured and left are   gettign mutated which si causing them to terminate the loop early 
     } else {
-        for (int i =index; i ==  computed.length(); i++) {
+        for (int i =index; i < computed.length(); i++) {
             std::swap(computed[index], computed[i]);
             std::cout <<computed <<std::endl;
-            permutation(computed, index++);
+            
+            permutation(computed, index);
         }
+            index++;
     }
     return;
 }
 int main() {
-    permutation("deva",0);
+    std::string fact="deva";
+    permutation(fact,0);
 }
