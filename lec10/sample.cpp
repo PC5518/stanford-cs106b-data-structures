@@ -1,2 +1,8 @@
 #include <iostream>
-//  let's solve it using the matching the number logic via backtrackign and recursion
+//  let's solbe the previous permutation build up problem to undersyand the appciaton of backtrackign
+void backtraking(std::string pin, std::string data) {
+    
+}
+int main() {
+    
+}
