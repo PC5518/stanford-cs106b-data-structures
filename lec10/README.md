@@ -51,3 +51,6 @@ THE HEART OF BACKTRACKING (The "Do
 
 # backtracking:  the idea behind state saving
 <img width="1893" height="892" alt="image" src="https://github.com/user-attachments/assets/0a2e81f2-0d42-4018-ae16-4b4e0c71b8ee" />
+
+
+
