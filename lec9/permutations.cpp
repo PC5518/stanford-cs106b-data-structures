@@ -11,7 +11,7 @@ void permutation(std::string computed, std::string left ) {
     } else {
         for (int i =0; i < left.length(); i++) {
             std::string tempa=computed;  // now this is the photocopy mehtod and it doesn tuse backtracign therefore more ram we can solve the same problem usign backtrackign wihtout occupying ram
-            std::string tempb= left;
+            std::string tempb= left;  // this is the eaxact thign why we use backtraking as it avoids the photocopyign method 
             tempa= tempa+ left[i];
             tempb.erase(i,1);
             permutation(tempa, tempb);
