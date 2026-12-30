@@ -52,5 +52,6 @@ THE HEART OF BACKTRACKING (The "Do
 # backtracking:  the idea behind state saving
 <img width="1893" height="892" alt="image" src="https://github.com/user-attachments/assets/0a2e81f2-0d42-4018-ae16-4b4e0c71b8ee" />
 
-
+# the  workign rule of backtrackign or it's application in permutation forming  
+<img width="1832" height="884" alt="image" src="https://github.com/user-attachments/assets/3793f472-521d-42b0-a977-79aa5660d155" />
 
