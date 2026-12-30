@@ -1,0 +1,31 @@
+[THE ONLY STRING IN RAM: "ABC"]
+                                    (index = 0)
+                                /        |        \
+            (DO: swap 0,0)    /          |          \   (DO: swap 0,2)
+                            /            |            \
+                          /        (DO: swap 0,1)       \
+                        ▼                ▼                ▼
+                     "ABC"             "BAC"            "CBA" 
+                   (index = 1)       (index = 1)      (index = 1)
+                   /       \          /       \         /       \
+       swap(1,1) /  swap(1,2)\ s(1,1)/  s(1,2) \s(1,1)/   swap(1,2)\
+               /             \     /             \   /             \
+             ▼               ▼   ▼               ▼ ▼               ▼
+           "ABC"           "ACB" "BAC"         "BCA" "CBA"         "CAB"
+          (idx=2)         (idx=2)(idx=2)      (idx=2)(idx=2)      (idx=2)
+            |                |     |             |     |             |
+         🖨️ "ABC"         🖨️ "ACB" 🖨️ "BAC"      🖨️ "BCA" 🖨️ "CBA"       🖨️ "CAB"
+            |                |     |             |     |             |
+            ▼                ▼     ▼             ▼     ▼             ▼
+       [UNDO:s(1,1)]   [UNDO:s(1,2)] ...           ...   ...           ...
+            |                |
+             \              /
+               \          /
+                ▼        ▼
+              BACK TO: "ABC" (Index 1 completed!)
+                 |
+                 ▼
+           [UNDO: s(0,0)]
+                 |
+                 ▼
+         BACK TO ORIGINAL: "ABC" (Ready for the next branch!)
