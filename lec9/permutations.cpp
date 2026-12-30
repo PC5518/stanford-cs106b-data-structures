@@ -10,7 +10,7 @@ void permutation(std::string computed, std::string left ) {
         // issue: both the the compured and left are   gettign mutated which si causing them to terminate the loop early 
     } else {
         for (int i =0; i < left.length(); i++) {
-            std::string tempa=computed;
+            std::string tempa=computed;  // now this is the photocopy mehtod and it doesn tuse backtracign therefore more ram we can solve the same problem usign backtrackign wihtout occupying ram
             std::string tempb= left;
             tempa= tempa+ left[i];
             tempb.erase(i,1);
