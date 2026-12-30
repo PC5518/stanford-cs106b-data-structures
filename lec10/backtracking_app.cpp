@@ -3,7 +3,7 @@
 // Tree recursion: each loop iteration branches into a new state by fixing
 // one character into 'tempa', forming a decision tree down to the leaf (left == "").
 
-void permutation(std::string computed, int index ) {
+void permutation(std::string& computed, int index ) {
     if (index== computed.length()) {
         std::cout <<computed << "\n";
         computed.clear();
@@ -16,5 +16,4 @@ void permutation(std::string computed, int index ) {
     return;
 }
 int main() {
-    permutation("", "aditya");
 }
