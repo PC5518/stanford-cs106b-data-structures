@@ -7,11 +7,11 @@ void permutation(std::string& computed , int index ) {
     }
     else {
         for (int i =index; i < computed.length(); i++) {
+            index++;
             std::swap(computed[index], computed[i]);
             if (index== computed.length()-2) {
                 std::cout<< computed<<std::endl;
             }
-            index++;
             permutation(computed, index);
         }
     }
