@@ -1,20 +1,10 @@
 #include <iostream>
 #include <algorithm>
 #include <string>
+// now here we have to avoid the memory getting loaded ie variable copying and taking up ram
 void permutation(std::string& computed , int index ) {
-    if (index== computed.length()-1) {
-        return;
-    }
-    else {
-        for (int i =index; i < computed.length(); i++) {
-            index++;
-            std::swap(computed[index], computed[i]);
-            if (index== computed.length()-2) {
-                std::cout<< computed<<std::endl;
-            }
-            permutation(computed, index);
-        }
-    }
+    // first take the base case 
+    //  then we will aplly the conditon which will also act as the integraetd recursiv e loop
     return;
 }
 int main() {
