@@ -52,3 +52,6 @@ basically in simple language the one whoch ois created via class is an object in
 
 # my obervation on return in fxns we often use mostly for termination
 * basiclly we use return (datatype data)/fxn_itself when we wsnt to compute a data or if i don't wan't return anythign(liek void fxn(arguments)) we just do return; or simplly call the fxn if we want recursion under void returnign based fxn s
+
+
+# Shubh new year 2027! hare krishna !

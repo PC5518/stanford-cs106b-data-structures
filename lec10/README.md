@@ -55,3 +55,5 @@ THE HEART OF BACKTRACKING (The "Do
 # the  workign rule of backtrackign or it's application in permutation forming  
 <img width="1832" height="884" alt="image" src="https://github.com/user-attachments/assets/3793f472-521d-42b0-a977-79aa5660d155" />
 
+
+# the master rule of backtrackign in my own language:  Kaam Karo → Aage Badho → Safai Karo
