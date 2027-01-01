@@ -30,3 +30,11 @@ backtrackign is like: Kaam Karo → Aage Badho → Safai Karo
                  |
                  ▼
          BACK TO ORIGINAL: "ABC" (Ready for the next branch!)
+
+
+
+
+
+
+
+now the main change in backtrackign from normal recursion is that we will use pass by reference and dis adopt the photo copyign method

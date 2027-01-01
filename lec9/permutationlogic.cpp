@@ -1,4 +1,5 @@
-[BIG BOSS] permute(soFar="", rest="ABC")
+ permute(soFar="", rest="ABC")
+
   │
   ├─▶ Loop i=0 (Picks 'A') ─────────┐
   │                                 ▼
